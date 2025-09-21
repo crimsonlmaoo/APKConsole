@@ -1,0 +1,14 @@
+C:\Users\dwood\source\repos\FSharpFirstProject\FSharpFirstProject\bin\Debug\net10.0\FSharpFirstProject.exe
+C:\Users\dwood\source\repos\FSharpFirstProject\FSharpFirstProject\bin\Debug\net10.0\FSharpFirstProject.deps.json
+C:\Users\dwood\source\repos\FSharpFirstProject\FSharpFirstProject\bin\Debug\net10.0\FSharpFirstProject.runtimeconfig.json
+C:\Users\dwood\source\repos\FSharpFirstProject\FSharpFirstProject\bin\Debug\net10.0\FSharpFirstProject.dll
+C:\Users\dwood\source\repos\FSharpFirstProject\FSharpFirstProject\bin\Debug\net10.0\FSharpFirstProject.pdb
+C:\Users\dwood\source\repos\FSharpFirstProject\FSharpFirstProject\obj\Debug\net10.0\FSharpFirstProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dwood\source\repos\FSharpFirstProject\FSharpFirstProject\obj\Debug\net10.0\FSharpFirstProject.AssemblyInfoInputs.cache
+C:\Users\dwood\source\repos\FSharpFirstProject\FSharpFirstProject\obj\Debug\net10.0\FSharpFirstProject.AssemblyInfo.vb
+C:\Users\dwood\source\repos\FSharpFirstProject\FSharpFirstProject\obj\Debug\net10.0\FSharpFirstProject.vbproj.CoreCompileInputs.cache
+C:\Users\dwood\source\repos\FSharpFirstProject\FSharpFirstProject\obj\Debug\net10.0\FSharpFirstProject.dll
+C:\Users\dwood\source\repos\FSharpFirstProject\FSharpFirstProject\obj\Debug\net10.0\refint\FSharpFirstProject.dll
+C:\Users\dwood\source\repos\FSharpFirstProject\FSharpFirstProject\obj\Debug\net10.0\FSharpFirstProject.pdb
+C:\Users\dwood\source\repos\FSharpFirstProject\FSharpFirstProject\obj\Debug\net10.0\FSharpFirstProject.genruntimeconfig.cache
+C:\Users\dwood\source\repos\FSharpFirstProject\FSharpFirstProject\obj\Debug\net10.0\ref\FSharpFirstProject.dll
